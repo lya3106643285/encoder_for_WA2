@@ -1,6 +1,13 @@
 {
-  "source": "mapping.txt",
+  "schema_version": 1,
   "format": "pseudo-sjis-cn-to-hex",
+  "metadata": {
+    "source": "mapping.txt",
+    "extension": null,
+    "mapping_entries": 369,
+    "candidate_entries": 370
+  },
+  "source": "mapping.txt",
   "fallback": "ASCII bytes are preserved; CP932 is used for encodable unmapped non-ASCII characters.",
   "mapping": {
     ".": "2E",
@@ -1483,6 +1490,2592 @@
       "9B 94"
     ]
   },
+  "entries": [
+    {
+      "char": ".",
+      "primary_hex": "2E",
+      "candidate_hex": [
+        "2E"
+      ]
+    },
+    {
+      "char": "0",
+      "primary_hex": "30",
+      "candidate_hex": [
+        "30"
+      ]
+    },
+    {
+      "char": "1",
+      "primary_hex": "31",
+      "candidate_hex": [
+        "31"
+      ]
+    },
+    {
+      "char": "2",
+      "primary_hex": "32",
+      "candidate_hex": [
+        "32"
+      ]
+    },
+    {
+      "char": "<",
+      "primary_hex": "3C",
+      "candidate_hex": [
+        "3C"
+      ]
+    },
+    {
+      "char": ">",
+      "primary_hex": "3E",
+      "candidate_hex": [
+        "3E"
+      ]
+    },
+    {
+      "char": "A",
+      "primary_hex": "41",
+      "candidate_hex": [
+        "41"
+      ]
+    },
+    {
+      "char": "C",
+      "primary_hex": "43",
+      "candidate_hex": [
+        "43"
+      ]
+    },
+    {
+      "char": "H",
+      "primary_hex": "48",
+      "candidate_hex": [
+        "48"
+      ]
+    },
+    {
+      "char": "M",
+      "primary_hex": "4D",
+      "candidate_hex": [
+        "4D"
+      ]
+    },
+    {
+      "char": "P",
+      "primary_hex": "50",
+      "candidate_hex": [
+        "50"
+      ]
+    },
+    {
+      "char": "R",
+      "primary_hex": "52",
+      "candidate_hex": [
+        "52"
+      ]
+    },
+    {
+      "char": "T",
+      "primary_hex": "54",
+      "candidate_hex": [
+        "54"
+      ]
+    },
+    {
+      "char": "\\",
+      "primary_hex": "5C",
+      "candidate_hex": [
+        "5C"
+      ]
+    },
+    {
+      "char": "a",
+      "primary_hex": "61",
+      "candidate_hex": [
+        "61"
+      ]
+    },
+    {
+      "char": "e",
+      "primary_hex": "65",
+      "candidate_hex": [
+        "65"
+      ]
+    },
+    {
+      "char": "i",
+      "primary_hex": "69",
+      "candidate_hex": [
+        "69"
+      ]
+    },
+    {
+      "char": "m",
+      "primary_hex": "6D",
+      "candidate_hex": [
+        "6D"
+      ]
+    },
+    {
+      "char": "n",
+      "primary_hex": "6E",
+      "candidate_hex": [
+        "6E"
+      ]
+    },
+    {
+      "char": "p",
+      "primary_hex": "70",
+      "candidate_hex": [
+        "70"
+      ]
+    },
+    {
+      "char": "s",
+      "primary_hex": "73",
+      "candidate_hex": [
+        "73"
+      ]
+    },
+    {
+      "char": "v",
+      "primary_hex": "76",
+      "candidate_hex": [
+        "76"
+      ]
+    },
+    {
+      "char": "|",
+      "primary_hex": "7C",
+      "candidate_hex": [
+        "7C"
+      ]
+    },
+    {
+      "char": "。",
+      "primary_hex": "81 42",
+      "candidate_hex": [
+        "81 42"
+      ]
+    },
+    {
+      "char": "，",
+      "primary_hex": "81 43",
+      "candidate_hex": [
+        "81 43"
+      ]
+    },
+    {
+      "char": "？",
+      "primary_hex": "81 48",
+      "candidate_hex": [
+        "81 48"
+      ]
+    },
+    {
+      "char": "…",
+      "primary_hex": "81 63",
+      "candidate_hex": [
+        "81 63"
+      ]
+    },
+    {
+      "char": "「",
+      "primary_hex": "81 75",
+      "candidate_hex": [
+        "81 75"
+      ]
+    },
+    {
+      "char": "」",
+      "primary_hex": "81 76",
+      "candidate_hex": [
+        "81 76"
+      ]
+    },
+    {
+      "char": "『",
+      "primary_hex": "81 77",
+      "candidate_hex": [
+        "81 77"
+      ]
+    },
+    {
+      "char": "』",
+      "primary_hex": "81 78",
+      "candidate_hex": [
+        "81 78"
+      ]
+    },
+    {
+      "char": "一",
+      "primary_hex": "88 9F",
+      "candidate_hex": [
+        "88 9F"
+      ]
+    },
+    {
+      "char": "三",
+      "primary_hex": "88 A4",
+      "candidate_hex": [
+        "88 A4"
+      ]
+    },
+    {
+      "char": "上",
+      "primary_hex": "88 A5",
+      "candidate_hex": [
+        "88 A5"
+      ]
+    },
+    {
+      "char": "下",
+      "primary_hex": "88 A6",
+      "candidate_hex": [
+        "88 A6"
+      ]
+    },
+    {
+      "char": "不",
+      "primary_hex": "88 A7",
+      "candidate_hex": [
+        "88 A7"
+      ]
+    },
+    {
+      "char": "与",
+      "primary_hex": "88 A8",
+      "candidate_hex": [
+        "88 A8"
+      ]
+    },
+    {
+      "char": "世",
+      "primary_hex": "88 AC",
+      "candidate_hex": [
+        "88 AC"
+      ]
+    },
+    {
+      "char": "丝",
+      "primary_hex": "88 B1",
+      "candidate_hex": [
+        "88 B1"
+      ]
+    },
+    {
+      "char": "两",
+      "primary_hex": "88 B3",
+      "candidate_hex": [
+        "88 B3"
+      ]
+    },
+    {
+      "char": "个",
+      "primary_hex": "88 B6",
+      "candidate_hex": [
+        "88 B6"
+      ]
+    },
+    {
+      "char": "中",
+      "primary_hex": "88 B8",
+      "candidate_hex": [
+        "88 B8"
+      ]
+    },
+    {
+      "char": "为",
+      "primary_hex": "88 BD",
+      "candidate_hex": [
+        "88 BD"
+      ]
+    },
+    {
+      "char": "主",
+      "primary_hex": "88 BE",
+      "candidate_hex": [
+        "88 BE"
+      ]
+    },
+    {
+      "char": "丽",
+      "primary_hex": "88 BF",
+      "candidate_hex": [
+        "88 BF"
+      ]
+    },
+    {
+      "char": "么",
+      "primary_hex": "88 C3",
+      "candidate_hex": [
+        "88 C3"
+      ]
+    },
+    {
+      "char": "之",
+      "primary_hex": "88 C5",
+      "candidate_hex": [
+        "88 C5"
+      ]
+    },
+    {
+      "char": "乌",
+      "primary_hex": "88 C6",
+      "candidate_hex": [
+        "88 C6"
+      ]
+    },
+    {
+      "char": "也",
+      "primary_hex": "88 D3",
+      "candidate_hex": [
+        "88 D3"
+      ]
+    },
+    {
+      "char": "了",
+      "primary_hex": "88 DA",
+      "candidate_hex": [
+        "88 DA"
+      ]
+    },
+    {
+      "char": "事",
+      "primary_hex": "88 DD",
+      "candidate_hex": [
+        "88 DD"
+      ]
+    },
+    {
+      "char": "于",
+      "primary_hex": "88 DF",
+      "candidate_hex": [
+        "88 DF"
+      ]
+    },
+    {
+      "char": "交",
+      "primary_hex": "88 EB",
+      "candidate_hex": [
+        "88 EB"
+      ]
+    },
+    {
+      "char": "人",
+      "primary_hex": "88 F4",
+      "candidate_hex": [
+        "88 F4"
+      ]
+    },
+    {
+      "char": "什",
+      "primary_hex": "88 F6",
+      "candidate_hex": [
+        "88 F6"
+      ]
+    },
+    {
+      "char": "仅",
+      "primary_hex": "88 F8",
+      "candidate_hex": [
+        "88 F8"
+      ]
+    },
+    {
+      "char": "今",
+      "primary_hex": "88 FB",
+      "candidate_hex": [
+        "88 FB"
+      ]
+    },
+    {
+      "char": "从",
+      "primary_hex": "89 41",
+      "candidate_hex": [
+        "89 41"
+      ]
+    },
+    {
+      "char": "以",
+      "primary_hex": "89 4B",
+      "candidate_hex": [
+        "89 4B"
+      ]
+    },
+    {
+      "char": "们",
+      "primary_hex": "89 4D",
+      "candidate_hex": [
+        "89 4D"
+      ]
+    },
+    {
+      "char": "仰",
+      "primary_hex": "89 4E",
+      "candidate_hex": [
+        "89 4E"
+      ]
+    },
+    {
+      "char": "任",
+      "primary_hex": "89 52",
+      "candidate_hex": [
+        "89 52"
+      ]
+    },
+    {
+      "char": "份",
+      "primary_hex": "89 53",
+      "candidate_hex": [
+        "89 53"
+      ]
+    },
+    {
+      "char": "伙",
+      "primary_hex": "89 5D",
+      "candidate_hex": [
+        "89 5D"
+      ]
+    },
+    {
+      "char": "会",
+      "primary_hex": "89 5E",
+      "candidate_hex": [
+        "89 5E"
+      ]
+    },
+    {
+      "char": "传",
+      "primary_hex": "89 61",
+      "candidate_hex": [
+        "89 61"
+      ]
+    },
+    {
+      "char": "伤",
+      "primary_hex": "89 62",
+      "candidate_hex": [
+        "89 62"
+      ]
+    },
+    {
+      "char": "伫",
+      "primary_hex": "89 65",
+      "candidate_hex": [
+        "89 65"
+      ]
+    },
+    {
+      "char": "但",
+      "primary_hex": "89 6D",
+      "candidate_hex": [
+        "89 6D"
+      ]
+    },
+    {
+      "char": "住",
+      "primary_hex": "89 70",
+      "candidate_hex": [
+        "89 70"
+      ]
+    },
+    {
+      "char": "体",
+      "primary_hex": "89 73",
+      "candidate_hex": [
+        "89 73"
+      ]
+    },
+    {
+      "char": "何",
+      "primary_hex": "89 74",
+      "candidate_hex": [
+        "89 74"
+      ]
+    },
+    {
+      "char": "你",
+      "primary_hex": "89 78",
+      "candidate_hex": [
+        "89 78"
+      ]
+    },
+    {
+      "char": "依",
+      "primary_hex": "89 85",
+      "candidate_hex": [
+        "89 85"
+      ]
+    },
+    {
+      "char": "便",
+      "primary_hex": "89 8D",
+      "candidate_hex": [
+        "89 8D"
+      ]
+    },
+    {
+      "char": "保",
+      "primary_hex": "89 97",
+      "candidate_hex": [
+        "89 97"
+      ]
+    },
+    {
+      "char": "信",
+      "primary_hex": "89 98",
+      "candidate_hex": [
+        "89 98"
+      ]
+    },
+    {
+      "char": "候",
+      "primary_hex": "89 A3",
+      "candidate_hex": [
+        "89 A3"
+      ]
+    },
+    {
+      "char": "借",
+      "primary_hex": "89 A5",
+      "candidate_hex": [
+        "89 A5"
+      ]
+    },
+    {
+      "char": "做",
+      "primary_hex": "89 AE",
+      "candidate_hex": [
+        "89 AE"
+      ]
+    },
+    {
+      "char": "偷",
+      "primary_hex": "89 B2",
+      "candidate_hex": [
+        "89 B2"
+      ]
+    },
+    {
+      "char": "像",
+      "primary_hex": "89 BB",
+      "candidate_hex": [
+        "89 BB"
+      ]
+    },
+    {
+      "char": "先",
+      "primary_hex": "89 C6",
+      "candidate_hex": [
+        "89 C6"
+      ]
+    },
+    {
+      "char": "入",
+      "primary_hex": "89 CF",
+      "candidate_hex": [
+        "89 CF"
+      ]
+    },
+    {
+      "char": "全",
+      "primary_hex": "89 D0",
+      "candidate_hex": [
+        "89 D0"
+      ]
+    },
+    {
+      "char": "其",
+      "primary_hex": "89 DA",
+      "candidate_hex": [
+        "89 DA"
+      ]
+    },
+    {
+      "char": "具",
+      "primary_hex": "89 DB",
+      "candidate_hex": [
+        "89 DB"
+      ]
+    },
+    {
+      "char": "再",
+      "primary_hex": "89 E5",
+      "candidate_hex": [
+        "89 E5"
+      ]
+    },
+    {
+      "char": "冷",
+      "primary_hex": "89 F7",
+      "candidate_hex": [
+        "89 F7"
+      ]
+    },
+    {
+      "char": "冻",
+      "primary_hex": "89 F8",
+      "candidate_hex": [
+        "89 F8"
+      ]
+    },
+    {
+      "char": "出",
+      "primary_hex": "8A 51",
+      "candidate_hex": [
+        "8A 51"
+      ]
+    },
+    {
+      "char": "分",
+      "primary_hex": "8A 58",
+      "candidate_hex": [
+        "8A 58"
+      ]
+    },
+    {
+      "char": "切",
+      "primary_hex": "8A 59",
+      "candidate_hex": [
+        "8A 59"
+      ]
+    },
+    {
+      "char": "刚",
+      "primary_hex": "8A 60",
+      "candidate_hex": [
+        "8A 60"
+      ]
+    },
+    {
+      "char": "到",
+      "primary_hex": "8A 6A",
+      "candidate_hex": [
+        "8A 6A"
+      ]
+    },
+    {
+      "char": "制",
+      "primary_hex": "8A 6B",
+      "candidate_hex": [
+        "8A 6B"
+      ]
+    },
+    {
+      "char": "前",
+      "primary_hex": "8A 74",
+      "candidate_hex": [
+        "8A 74"
+      ]
+    },
+    {
+      "char": "剩",
+      "primary_hex": "8A 7B",
+      "candidate_hex": [
+        "8A 7B"
+      ]
+    },
+    {
+      "char": "力",
+      "primary_hex": "8A 82",
+      "candidate_hex": [
+        "8A 82"
+      ]
+    },
+    {
+      "char": "加",
+      "primary_hex": "8A 86",
+      "candidate_hex": [
+        "8A 86"
+      ]
+    },
+    {
+      "char": "动",
+      "primary_hex": "8A 89",
+      "candidate_hex": [
+        "8A 89"
+      ]
+    },
+    {
+      "char": "劲",
+      "primary_hex": "8A 8D",
+      "candidate_hex": [
+        "8A 8D"
+      ]
+    },
+    {
+      "char": "勉",
+      "primary_hex": "8A 94",
+      "candidate_hex": [
+        "8A 94"
+      ]
+    },
+    {
+      "char": "化",
+      "primary_hex": "8A 9E",
+      "candidate_hex": [
+        "8A 9E"
+      ]
+    },
+    {
+      "char": "占",
+      "primary_hex": "8A B7",
+      "candidate_hex": [
+        "8A B7"
+      ]
+    },
+    {
+      "char": "即",
+      "primary_hex": "8A C0",
+      "candidate_hex": [
+        "8A C0"
+      ]
+    },
+    {
+      "char": "却",
+      "primary_hex": "8A C1",
+      "candidate_hex": [
+        "8A C1"
+      ]
+    },
+    {
+      "char": "压",
+      "primary_hex": "8A CA",
+      "candidate_hex": [
+        "8A CA"
+      ]
+    },
+    {
+      "char": "厌",
+      "primary_hex": "8A CB",
+      "candidate_hex": [
+        "8A CB"
+      ]
+    },
+    {
+      "char": "厚",
+      "primary_hex": "8A CE",
+      "candidate_hex": [
+        "8A CE"
+      ]
+    },
+    {
+      "char": "原",
+      "primary_hex": "8A CF",
+      "candidate_hex": [
+        "8A CF"
+      ]
+    },
+    {
+      "char": "去",
+      "primary_hex": "8A D5",
+      "candidate_hex": [
+        "8A D5"
+      ]
+    },
+    {
+      "char": "又",
+      "primary_hex": "8A D8",
+      "candidate_hex": [
+        "8A D8"
+      ]
+    },
+    {
+      "char": "及",
+      "primary_hex": "8A DA",
+      "candidate_hex": [
+        "8A DA"
+      ]
+    },
+    {
+      "char": "反",
+      "primary_hex": "8A DD",
+      "candidate_hex": [
+        "8A DD"
+      ]
+    },
+    {
+      "char": "发",
+      "primary_hex": "8A DE",
+      "candidate_hex": [
+        "8A DE"
+      ]
+    },
+    {
+      "char": "受",
+      "primary_hex": "8A E1",
+      "candidate_hex": [
+        "8A E1"
+      ]
+    },
+    {
+      "char": "叛",
+      "primary_hex": "8A E4",
+      "candidate_hex": [
+        "8A E4"
+      ]
+    },
+    {
+      "char": "口",
+      "primary_hex": "8A E6",
+      "candidate_hex": [
+        "8A E6"
+      ]
+    },
+    {
+      "char": "句",
+      "primary_hex": "8A E8",
+      "candidate_hex": [
+        "8A E8"
+      ]
+    },
+    {
+      "char": "只",
+      "primary_hex": "8A EC",
+      "candidate_hex": [
+        "8A EC"
+      ]
+    },
+    {
+      "char": "同",
+      "primary_hex": "8B 45",
+      "candidate_hex": [
+        "8B 45"
+      ]
+    },
+    {
+      "char": "后",
+      "primary_hex": "8B 47",
+      "candidate_hex": [
+        "8B 47"
+      ]
+    },
+    {
+      "char": "向",
+      "primary_hex": "8B 49",
+      "candidate_hex": [
+        "8B 49"
+      ]
+    },
+    {
+      "char": "吗",
+      "primary_hex": "8B 4C",
+      "candidate_hex": [
+        "8B 4C"
+      ]
+    },
+    {
+      "char": "君",
+      "primary_hex": "8B 4D",
+      "candidate_hex": [
+        "8B 4D"
+      ]
+    },
+    {
+      "char": "吧",
+      "primary_hex": "8B 52",
+      "candidate_hex": [
+        "8B 52"
+      ]
+    },
+    {
+      "char": "听",
+      "primary_hex": "8B 55",
+      "candidate_hex": [
+        "8B 55"
+      ]
+    },
+    {
+      "char": "呐",
+      "primary_hex": "8B 66",
+      "candidate_hex": [
+        "8B 66"
+      ]
+    },
+    {
+      "char": "呜",
+      "primary_hex": "8B 6C",
+      "candidate_hex": [
+        "8B 6C"
+      ]
+    },
+    {
+      "char": "和",
+      "primary_hex": "8B 7C",
+      "candidate_hex": [
+        "8B 7C"
+      ]
+    },
+    {
+      "char": "咖",
+      "primary_hex": "8B 83",
+      "candidate_hex": [
+        "8B 83"
+      ]
+    },
+    {
+      "char": "哦",
+      "primary_hex": "8B A8",
+      "candidate_hex": [
+        "8B A8"
+      ]
+    },
+    {
+      "char": "啊",
+      "primary_hex": "8B C5",
+      "candidate_hex": [
+        "8B C5"
+      ]
+    },
+    {
+      "char": "啡",
+      "primary_hex": "8B C8",
+      "candidate_hex": [
+        "8B C8"
+      ]
+    },
+    {
+      "char": "喝",
+      "primary_hex": "8B E0",
+      "candidate_hex": [
+        "8B E0"
+      ]
+    },
+    {
+      "char": "喧",
+      "primary_hex": "8B E1",
+      "candidate_hex": [
+        "8B E1"
+      ]
+    },
+    {
+      "char": "嗯",
+      "primary_hex": "8B F3",
+      "candidate_hex": [
+        "8B F3"
+      ]
+    },
+    {
+      "char": "嚣",
+      "primary_hex": "8C 58",
+      "candidate_hex": [
+        "8C 58"
+      ]
+    },
+    {
+      "char": "回",
+      "primary_hex": "8C 60",
+      "candidate_hex": [
+        "8C 60"
+      ]
+    },
+    {
+      "char": "在",
+      "primary_hex": "8C 72",
+      "candidate_hex": [
+        "8C 72"
+      ]
+    },
+    {
+      "char": "地",
+      "primary_hex": "8C 74",
+      "candidate_hex": [
+        "8C 74"
+      ]
+    },
+    {
+      "char": "场",
+      "primary_hex": "8C 75",
+      "candidate_hex": [
+        "8C 75"
+      ]
+    },
+    {
+      "char": "坚",
+      "primary_hex": "8C 7F",
+      "candidate_hex": [
+        "8C 7F"
+      ]
+    },
+    {
+      "char": "埋",
+      "primary_hex": "8C 91",
+      "candidate_hex": [
+        "8C 91"
+      ]
+    },
+    {
+      "char": "声",
+      "primary_hex": "8C B2",
+      "candidate_hex": [
+        "8C B2"
+      ]
+    },
+    {
+      "char": "天",
+      "primary_hex": "8C C0",
+      "candidate_hex": [
+        "8C C0"
+      ]
+    },
+    {
+      "char": "失",
+      "primary_hex": "8C C5",
+      "candidate_hex": [
+        "8C C5"
+      ]
+    },
+    {
+      "char": "头",
+      "primary_hex": "8C C6",
+      "candidate_hex": [
+        "8C C6"
+      ]
+    },
+    {
+      "char": "女",
+      "primary_hex": "8C DA",
+      "candidate_hex": [
+        "8C DA"
+      ]
+    },
+    {
+      "char": "她",
+      "primary_hex": "8C DE",
+      "candidate_hex": [
+        "8C DE"
+      ]
+    },
+    {
+      "char": "如",
+      "primary_hex": "8C E0",
+      "candidate_hex": [
+        "8C E0"
+      ]
+    },
+    {
+      "char": "子",
+      "primary_hex": "8D 57",
+      "candidate_hex": [
+        "8D 57"
+      ]
+    },
+    {
+      "char": "存",
+      "primary_hex": "8D 5C",
+      "candidate_hex": [
+        "8D 5C"
+      ]
+    },
+    {
+      "char": "孤",
+      "primary_hex": "8D 62",
+      "candidate_hex": [
+        "8D 62"
+      ]
+    },
+    {
+      "char": "孩",
+      "primary_hex": "8D 64",
+      "candidate_hex": [
+        "8D 64"
+      ]
+    },
+    {
+      "char": "实",
+      "primary_hex": "8D 77",
+      "candidate_hex": [
+        "8D 77"
+      ]
+    },
+    {
+      "char": "家",
+      "primary_hex": "8D 84",
+      "candidate_hex": [
+        "8D 84"
+      ]
+    },
+    {
+      "char": "密",
+      "primary_hex": "8D 8B",
+      "candidate_hex": [
+        "8D 8B"
+      ]
+    },
+    {
+      "char": "寒",
+      "primary_hex": "8D 8E",
+      "candidate_hex": [
+        "8D 8E"
+      ]
+    },
+    {
+      "char": "对",
+      "primary_hex": "8D 97",
+      "candidate_hex": [
+        "8D 97"
+      ]
+    },
+    {
+      "char": "寻",
+      "primary_hex": "8D 99",
+      "candidate_hex": [
+        "8D 99"
+      ]
+    },
+    {
+      "char": "将",
+      "primary_hex": "8D 9F",
+      "candidate_hex": [
+        "8D 9F"
+      ]
+    },
+    {
+      "char": "少",
+      "primary_hex": "8D A2",
+      "candidate_hex": [
+        "8D A2"
+      ]
+    },
+    {
+      "char": "就",
+      "primary_hex": "8D AA",
+      "candidate_hex": [
+        "8D AA"
+      ]
+    },
+    {
+      "char": "尽",
+      "primary_hex": "8D B1",
+      "candidate_hex": [
+        "8D B1"
+      ]
+    },
+    {
+      "char": "差",
+      "primary_hex": "8D E3",
+      "candidate_hex": [
+        "8D E3"
+      ]
+    },
+    {
+      "char": "己",
+      "primary_hex": "8D E4",
+      "candidate_hex": [
+        "8D E4"
+      ]
+    },
+    {
+      "char": "已",
+      "primary_hex": "8D E5",
+      "candidate_hex": [
+        "8D E5"
+      ]
+    },
+    {
+      "char": "希",
+      "primary_hex": "8D EF",
+      "candidate_hex": [
+        "8D EF"
+      ]
+    },
+    {
+      "char": "广",
+      "primary_hex": "8E 4C",
+      "candidate_hex": [
+        "8E 4C"
+      ]
+    },
+    {
+      "char": "底",
+      "primary_hex": "8E 56",
+      "candidate_hex": [
+        "8E 56"
+      ]
+    },
+    {
+      "char": "度",
+      "primary_hex": "8E 5A",
+      "candidate_hex": [
+        "8E 5A"
+      ]
+    },
+    {
+      "char": "开",
+      "primary_hex": "8E 65",
+      "candidate_hex": [
+        "8E 65"
+      ]
+    },
+    {
+      "char": "弃",
+      "primary_hex": "8E 67",
+      "candidate_hex": [
+        "8E 67"
+      ]
+    },
+    {
+      "char": "式",
+      "primary_hex": "8E 6A",
+      "candidate_hex": [
+        "8E 6A"
+      ]
+    },
+    {
+      "char": "引",
+      "primary_hex": "8E 6C",
+      "candidate_hex": [
+        "8E 6C"
+      ]
+    },
+    {
+      "char": "强",
+      "primary_hex": "8E 77",
+      "candidate_hex": [
+        "8E 77"
+      ]
+    },
+    {
+      "char": "当",
+      "primary_hex": "8E 7A",
+      "candidate_hex": [
+        "8E 7A"
+      ]
+    },
+    {
+      "char": "彻",
+      "primary_hex": "8E 84",
+      "candidate_hex": [
+        "8E 84"
+      ]
+    },
+    {
+      "char": "得",
+      "primary_hex": "8E 90",
+      "candidate_hex": [
+        "8E 90"
+      ]
+    },
+    {
+      "char": "心",
+      "primary_hex": "8E 98",
+      "candidate_hex": [
+        "8E 98"
+      ]
+    },
+    {
+      "char": "忆",
+      "primary_hex": "8E 9A",
+      "candidate_hex": [
+        "8E 9A"
+      ]
+    },
+    {
+      "char": "忍",
+      "primary_hex": "8E 9C",
+      "candidate_hex": [
+        "8E 9C"
+      ]
+    },
+    {
+      "char": "忘",
+      "primary_hex": "8E A0",
+      "candidate_hex": [
+        "8E A0"
+      ]
+    },
+    {
+      "char": "快",
+      "primary_hex": "8E A6",
+      "candidate_hex": [
+        "8E A6"
+      ]
+    },
+    {
+      "char": "态",
+      "primary_hex": "8E AB",
+      "candidate_hex": [
+        "8E AB"
+      ]
+    },
+    {
+      "char": "悲",
+      "primary_hex": "8E DF",
+      "candidate_hex": [
+        "8E DF"
+      ]
+    },
+    {
+      "char": "情",
+      "primary_hex": "8E E2",
+      "candidate_hex": [
+        "8E E2"
+      ]
+    },
+    {
+      "char": "想",
+      "primary_hex": "8E F6",
+      "candidate_hex": [
+        "8E F6"
+      ]
+    },
+    {
+      "char": "愈",
+      "primary_hex": "8E FC",
+      "candidate_hex": [
+        "8E FC"
+      ]
+    },
+    {
+      "char": "意",
+      "primary_hex": "8F 41",
+      "candidate_hex": [
+        "8F 41"
+      ]
+    },
+    {
+      "char": "感",
+      "primary_hex": "8F 44",
+      "candidate_hex": [
+        "8F 44"
+      ]
+    },
+    {
+      "char": "我",
+      "primary_hex": "8F 63",
+      "candidate_hex": [
+        "8F 63"
+      ]
+    },
+    {
+      "char": "所",
+      "primary_hex": "8F 70",
+      "candidate_hex": [
+        "8F 70"
+      ]
+    },
+    {
+      "char": "手",
+      "primary_hex": "8F 74",
+      "candidate_hex": [
+        "8F 74"
+      ]
+    },
+    {
+      "char": "打",
+      "primary_hex": "8F 79",
+      "candidate_hex": [
+        "8F 79"
+      ]
+    },
+    {
+      "char": "找",
+      "primary_hex": "8F 8A",
+      "candidate_hex": [
+        "8F 8A"
+      ]
+    },
+    {
+      "char": "把",
+      "primary_hex": "8F 8F",
+      "candidate_hex": [
+        "8F 8F"
+      ]
+    },
+    {
+      "char": "抑",
+      "primary_hex": "8F 90",
+      "candidate_hex": [
+        "8F 90"
+      ]
+    },
+    {
+      "char": "抛",
+      "primary_hex": "8F 98",
+      "candidate_hex": [
+        "8F 98"
+      ]
+    },
+    {
+      "char": "抬",
+      "primary_hex": "8F A1",
+      "candidate_hex": [
+        "8F A1"
+      ]
+    },
+    {
+      "char": "持",
+      "primary_hex": "8F CD",
+      "candidate_hex": [
+        "8F CD"
+      ]
+    },
+    {
+      "char": "据",
+      "primary_hex": "8F F2",
+      "candidate_hex": [
+        "8F F2"
+      ]
+    },
+    {
+      "char": "接",
+      "primary_hex": "90 47",
+      "candidate_hex": [
+        "90 47"
+      ]
+    },
+    {
+      "char": "掩",
+      "primary_hex": "90 4A",
+      "candidate_hex": [
+        "90 4A",
+        "9A A5"
+      ]
+    },
+    {
+      "char": "握",
+      "primary_hex": "90 55",
+      "candidate_hex": [
+        "90 55"
+      ]
+    },
+    {
+      "char": "擎",
+      "primary_hex": "90 86",
+      "candidate_hex": [
+        "90 86"
+      ]
+    },
+    {
+      "char": "放",
+      "primary_hex": "90 90",
+      "candidate_hex": [
+        "90 90"
+      ]
+    },
+    {
+      "char": "方",
+      "primary_hex": "90 B0",
+      "candidate_hex": [
+        "90 B0"
+      ]
+    },
+    {
+      "char": "无",
+      "primary_hex": "90 B7",
+      "candidate_hex": [
+        "90 B7"
+      ]
+    },
+    {
+      "char": "日",
+      "primary_hex": "90 B9",
+      "candidate_hex": [
+        "90 B9"
+      ]
+    },
+    {
+      "char": "旦",
+      "primary_hex": "90 BA",
+      "candidate_hex": [
+        "90 BA"
+      ]
+    },
+    {
+      "char": "时",
+      "primary_hex": "90 C0",
+      "candidate_hex": [
+        "90 C0"
+      ]
+    },
+    {
+      "char": "春",
+      "primary_hex": "90 CB",
+      "candidate_hex": [
+        "90 CB"
+      ]
+    },
+    {
+      "char": "是",
+      "primary_hex": "90 CF",
+      "candidate_hex": [
+        "90 CF"
+      ]
+    },
+    {
+      "char": "暖",
+      "primary_hex": "90 E9",
+      "candidate_hex": [
+        "90 E9"
+      ]
+    },
+    {
+      "char": "曾",
+      "primary_hex": "90 F8",
+      "candidate_hex": [
+        "90 F8"
+      ]
+    },
+    {
+      "char": "最",
+      "primary_hex": "90 FA",
+      "candidate_hex": [
+        "90 FA"
+      ]
+    },
+    {
+      "char": "有",
+      "primary_hex": "90 FC",
+      "candidate_hex": [
+        "90 FC"
+      ]
+    },
+    {
+      "char": "望",
+      "primary_hex": "91 44",
+      "candidate_hex": [
+        "91 44"
+      ]
+    },
+    {
+      "char": "未",
+      "primary_hex": "91 49",
+      "candidate_hex": [
+        "91 49"
+      ]
+    },
+    {
+      "char": "机",
+      "primary_hex": "91 51",
+      "candidate_hex": [
+        "91 51"
+      ]
+    },
+    {
+      "char": "束",
+      "primary_hex": "91 5E",
+      "candidate_hex": [
+        "91 5E"
+      ]
+    },
+    {
+      "char": "来",
+      "primary_hex": "91 60",
+      "candidate_hex": [
+        "91 60"
+      ]
+    },
+    {
+      "char": "杯",
+      "primary_hex": "91 61",
+      "candidate_hex": [
+        "91 61"
+      ]
+    },
+    {
+      "char": "果",
+      "primary_hex": "91 6D",
+      "candidate_hex": [
+        "91 6D"
+      ]
+    },
+    {
+      "char": "架",
+      "primary_hex": "91 72",
+      "candidate_hex": [
+        "91 72"
+      ]
+    },
+    {
+      "char": "柔",
+      "primary_hex": "91 79",
+      "candidate_hex": [
+        "91 79"
+      ]
+    },
+    {
+      "char": "样",
+      "primary_hex": "91 89",
+      "candidate_hex": [
+        "91 89"
+      ]
+    },
+    {
+      "char": "次",
+      "primary_hex": "91 CB",
+      "candidate_hex": [
+        "91 CB"
+      ]
+    },
+    {
+      "char": "欲",
+      "primary_hex": "91 CF",
+      "candidate_hex": [
+        "91 CF"
+      ]
+    },
+    {
+      "char": "歉",
+      "primary_hex": "91 D4",
+      "candidate_hex": [
+        "91 D4"
+      ]
+    },
+    {
+      "char": "正",
+      "primary_hex": "91 D7",
+      "candidate_hex": [
+        "91 D7"
+      ]
+    },
+    {
+      "char": "歧",
+      "primary_hex": "91 DB",
+      "candidate_hex": [
+        "91 DB"
+      ]
+    },
+    {
+      "char": "每",
+      "primary_hex": "91 EE",
+      "candidate_hex": [
+        "91 EE"
+      ]
+    },
+    {
+      "char": "毕",
+      "primary_hex": "91 F1",
+      "candidate_hex": [
+        "91 F1"
+      ]
+    },
+    {
+      "char": "永",
+      "primary_hex": "92 41",
+      "candidate_hex": [
+        "92 41"
+      ]
+    },
+    {
+      "char": "求",
+      "primary_hex": "92 43",
+      "candidate_hex": [
+        "92 43"
+      ]
+    },
+    {
+      "char": "沉",
+      "primary_hex": "92 51",
+      "candidate_hex": [
+        "92 51"
+      ]
+    },
+    {
+      "char": "没",
+      "primary_hex": "92 57",
+      "candidate_hex": [
+        "92 57"
+      ]
+    },
+    {
+      "char": "泣",
+      "primary_hex": "92 6D",
+      "candidate_hex": [
+        "92 6D"
+      ]
+    },
+    {
+      "char": "泥",
+      "primary_hex": "92 6E",
+      "candidate_hex": [
+        "92 6E"
+      ]
+    },
+    {
+      "char": "泪",
+      "primary_hex": "92 70",
+      "candidate_hex": [
+        "92 70"
+      ]
+    },
+    {
+      "char": "泫",
+      "primary_hex": "92 71",
+      "candidate_hex": [
+        "92 71"
+      ]
+    },
+    {
+      "char": "深",
+      "primary_hex": "92 AF",
+      "candidate_hex": [
+        "92 AF"
+      ]
+    },
+    {
+      "char": "渐",
+      "primary_hex": "92 B6",
+      "candidate_hex": [
+        "92 B6"
+      ]
+    },
+    {
+      "char": "温",
+      "primary_hex": "92 BD",
+      "candidate_hex": [
+        "92 BD"
+      ]
+    },
+    {
+      "char": "源",
+      "primary_hex": "92 CB",
+      "candidate_hex": [
+        "92 CB"
+      ]
+    },
+    {
+      "char": "灵",
+      "primary_hex": "93 42",
+      "candidate_hex": [
+        "93 42"
+      ]
+    },
+    {
+      "char": "点",
+      "primary_hex": "93 51",
+      "candidate_hex": [
+        "93 51"
+      ]
+    },
+    {
+      "char": "烂",
+      "primary_hex": "93 55",
+      "candidate_hex": [
+        "93 55"
+      ]
+    },
+    {
+      "char": "然",
+      "primary_hex": "93 69",
+      "candidate_hex": [
+        "93 69"
+      ]
+    },
+    {
+      "char": "片",
+      "primary_hex": "93 87",
+      "candidate_hex": [
+        "93 87"
+      ]
+    },
+    {
+      "char": "犯",
+      "primary_hex": "93 9A",
+      "candidate_hex": [
+        "93 9A"
+      ]
+    },
+    {
+      "char": "环",
+      "primary_hex": "93 BB",
+      "candidate_hex": [
+        "93 BB"
+      ]
+    },
+    {
+      "char": "现",
+      "primary_hex": "93 BC",
+      "candidate_hex": [
+        "93 BC"
+      ]
+    },
+    {
+      "char": "理",
+      "primary_hex": "93 C6",
+      "candidate_hex": [
+        "93 C6"
+      ]
+    },
+    {
+      "char": "用",
+      "primary_hex": "93 DB",
+      "candidate_hex": [
+        "93 DB"
+      ]
+    },
+    {
+      "char": "甩",
+      "primary_hex": "93 DC",
+      "candidate_hex": [
+        "93 DC"
+      ]
+    },
+    {
+      "char": "由",
+      "primary_hex": "93 DE",
+      "candidate_hex": [
+        "93 DE"
+      ]
+    },
+    {
+      "char": "界",
+      "primary_hex": "93 E7",
+      "candidate_hex": [
+        "93 E7"
+      ]
+    },
+    {
+      "char": "留",
+      "primary_hex": "93 EB",
+      "candidate_hex": [
+        "93 EB"
+      ]
+    },
+    {
+      "char": "痛",
+      "primary_hex": "94 49",
+      "candidate_hex": [
+        "94 49"
+      ]
+    },
+    {
+      "char": "白",
+      "primary_hex": "94 59",
+      "candidate_hex": [
+        "94 59"
+      ]
+    },
+    {
+      "char": "的",
+      "primary_hex": "94 5C",
+      "candidate_hex": [
+        "94 5C"
+      ]
+    },
+    {
+      "char": "目",
+      "primary_hex": "94 73",
+      "candidate_hex": [
+        "94 73"
+      ]
+    },
+    {
+      "char": "直",
+      "primary_hex": "94 76",
+      "candidate_hex": [
+        "94 76"
+      ]
+    },
+    {
+      "char": "相",
+      "primary_hex": "94 77",
+      "candidate_hex": [
+        "94 77"
+      ]
+    },
+    {
+      "char": "真",
+      "primary_hex": "94 7F",
+      "candidate_hex": [
+        "94 7F"
+      ]
+    },
+    {
+      "char": "眼",
+      "primary_hex": "94 88",
+      "candidate_hex": [
+        "94 88"
+      ]
+    },
+    {
+      "char": "着",
+      "primary_hex": "94 89",
+      "candidate_hex": [
+        "94 89"
+      ]
+    },
+    {
+      "char": "睹",
+      "primary_hex": "94 93",
+      "candidate_hex": [
+        "94 93"
+      ]
+    },
+    {
+      "char": "瞬",
+      "primary_hex": "94 A0",
+      "candidate_hex": [
+        "94 A0"
+      ]
+    },
+    {
+      "char": "知",
+      "primary_hex": "94 A7",
+      "candidate_hex": [
+        "94 A7"
+      ]
+    },
+    {
+      "char": "碎",
+      "primary_hex": "94 BE",
+      "candidate_hex": [
+        "94 BE"
+      ]
+    },
+    {
+      "char": "离",
+      "primary_hex": "94 DC",
+      "candidate_hex": [
+        "94 DC"
+      ]
+    },
+    {
+      "char": "种",
+      "primary_hex": "94 E3",
+      "candidate_hex": [
+        "94 E3"
+      ]
+    },
+    {
+      "char": "稍",
+      "primary_hex": "94 F0",
+      "candidate_hex": [
+        "94 F0"
+      ]
+    },
+    {
+      "char": "空",
+      "primary_hex": "95 40",
+      "candidate_hex": [
+        "95 40"
+      ]
+    },
+    {
+      "char": "立",
+      "primary_hex": "95 4D",
+      "candidate_hex": [
+        "95 4D"
+      ]
+    },
+    {
+      "char": "竟",
+      "primary_hex": "95 51",
+      "candidate_hex": [
+        "95 51"
+      ]
+    },
+    {
+      "char": "竭",
+      "primary_hex": "95 54",
+      "candidate_hex": [
+        "95 54"
+      ]
+    },
+    {
+      "char": "算",
+      "primary_hex": "95 71",
+      "candidate_hex": [
+        "95 71"
+      ]
+    },
+    {
+      "char": "粉",
+      "primary_hex": "95 80",
+      "candidate_hex": [
+        "95 80"
+      ]
+    },
+    {
+      "char": "粹",
+      "primary_hex": "95 89",
+      "candidate_hex": [
+        "95 89"
+      ]
+    },
+    {
+      "char": "糊",
+      "primary_hex": "95 8C",
+      "candidate_hex": [
+        "95 8C"
+      ]
+    },
+    {
+      "char": "紧",
+      "primary_hex": "95 97",
+      "candidate_hex": [
+        "95 97"
+      ]
+    },
+    {
+      "char": "纯",
+      "primary_hex": "95 AA",
+      "candidate_hex": [
+        "95 AA"
+      ]
+    },
+    {
+      "char": "线",
+      "primary_hex": "95 B4",
+      "candidate_hex": [
+        "95 B4"
+      ]
+    },
+    {
+      "char": "终",
+      "primary_hex": "95 BA",
+      "candidate_hex": [
+        "95 BA"
+      ]
+    },
+    {
+      "char": "经",
+      "primary_hex": "95 BF",
+      "candidate_hex": [
+        "95 BF"
+      ]
+    },
+    {
+      "char": "结",
+      "primary_hex": "95 C2",
+      "candidate_hex": [
+        "95 C2"
+      ]
+    },
+    {
+      "char": "绕",
+      "primary_hex": "95 C3",
+      "candidate_hex": [
+        "95 C3"
+      ]
+    },
+    {
+      "char": "给",
+      "primary_hex": "95 C5",
+      "candidate_hex": [
+        "95 C5"
+      ]
+    },
+    {
+      "char": "绝",
+      "primary_hex": "95 C8",
+      "candidate_hex": [
+        "95 C8"
+      ]
+    },
+    {
+      "char": "缚",
+      "primary_hex": "95 E5",
+      "candidate_hex": [
+        "95 E5"
+      ]
+    },
+    {
+      "char": "罢",
+      "primary_hex": "95 F7",
+      "candidate_hex": [
+        "95 F7"
+      ]
+    },
+    {
+      "char": "罪",
+      "primary_hex": "95 F9",
+      "candidate_hex": [
+        "95 F9"
+      ]
+    },
+    {
+      "char": "美",
+      "primary_hex": "96 42",
+      "candidate_hex": [
+        "96 42"
+      ]
+    },
+    {
+      "char": "而",
+      "primary_hex": "96 58",
+      "candidate_hex": [
+        "96 58"
+      ]
+    },
+    {
+      "char": "耐",
+      "primary_hex": "96 5A",
+      "candidate_hex": [
+        "96 5A"
+      ]
+    },
+    {
+      "char": "耳",
+      "primary_hex": "96 5E",
+      "candidate_hex": [
+        "96 5E"
+      ]
+    },
+    {
+      "char": "聋",
+      "primary_hex": "96 66",
+      "candidate_hex": [
+        "96 66"
+      ]
+    },
+    {
+      "char": "肮",
+      "primary_hex": "96 7D",
+      "candidate_hex": [
+        "96 7D"
+      ]
+    },
+    {
+      "char": "肯",
+      "primary_hex": "96 7E",
+      "candidate_hex": [
+        "96 7E"
+      ]
+    },
+    {
+      "char": "背",
+      "primary_hex": "96 87",
+      "candidate_hex": [
+        "96 87"
+      ]
+    },
+    {
+      "char": "胸",
+      "primary_hex": "96 92",
+      "candidate_hex": [
+        "96 92"
+      ]
+    },
+    {
+      "char": "脏",
+      "primary_hex": "96 9A",
+      "candidate_hex": [
+        "96 9A"
+      ]
+    },
+    {
+      "char": "脑",
+      "primary_hex": "96 9C",
+      "candidate_hex": [
+        "96 9C"
+      ]
+    },
+    {
+      "char": "脚",
+      "primary_hex": "96 9F",
+      "candidate_hex": [
+        "96 9F"
+      ]
+    },
+    {
+      "char": "自",
+      "primary_hex": "96 C2",
+      "candidate_hex": [
+        "96 C2"
+      ]
+    },
+    {
+      "char": "至",
+      "primary_hex": "96 C4",
+      "candidate_hex": [
+        "96 C4"
+      ]
+    },
+    {
+      "char": "般",
+      "primary_hex": "96 D0",
+      "candidate_hex": [
+        "96 D0"
+      ]
+    },
+    {
+      "char": "苦",
+      "primary_hex": "96 ED",
+      "candidate_hex": [
+        "96 ED"
+      ]
+    },
+    {
+      "char": "落",
+      "primary_hex": "97 65",
+      "candidate_hex": [
+        "97 65"
+      ]
+    },
+    {
+      "char": "藏",
+      "primary_hex": "97 87",
+      "candidate_hex": [
+        "97 87"
+      ]
+    },
+    {
+      "char": "融",
+      "primary_hex": "97 AF",
+      "candidate_hex": [
+        "97 AF"
+      ]
+    },
+    {
+      "char": "被",
+      "primary_hex": "97 C8",
+      "candidate_hex": [
+        "97 C8"
+      ]
+    },
+    {
+      "char": "要",
+      "primary_hex": "97 DA",
+      "candidate_hex": [
+        "97 DA"
+      ]
+    },
+    {
+      "char": "视",
+      "primary_hex": "97 E1",
+      "candidate_hex": [
+        "97 E1"
+      ]
+    },
+    {
+      "char": "誓",
+      "primary_hex": "97 EE",
+      "candidate_hex": [
+        "97 EE"
+      ]
+    },
+    {
+      "char": "讨",
+      "primary_hex": "97 F6",
+      "candidate_hex": [
+        "97 F6"
+      ]
+    },
+    {
+      "char": "让",
+      "primary_hex": "97 F7",
+      "candidate_hex": [
+        "97 F7"
+      ]
+    },
+    {
+      "char": "论",
+      "primary_hex": "98 46",
+      "candidate_hex": [
+        "98 46"
+      ]
+    },
+    {
+      "char": "话",
+      "primary_hex": "98 58",
+      "candidate_hex": [
+        "98 58"
+      ]
+    },
+    {
+      "char": "说",
+      "primary_hex": "98 66",
+      "candidate_hex": [
+        "98 66"
+      ]
+    },
+    {
+      "char": "请",
+      "primary_hex": "98 69",
+      "candidate_hex": [
+        "98 69"
+      ]
+    },
+    {
+      "char": "谅",
+      "primary_hex": "98 9F",
+      "candidate_hex": [
+        "98 9F"
+      ]
+    },
+    {
+      "char": "责",
+      "primary_hex": "98 BF",
+      "candidate_hex": [
+        "98 BF"
+      ]
+    },
+    {
+      "char": "贯",
+      "primary_hex": "98 CA",
+      "candidate_hex": [
+        "98 CA"
+      ]
+    },
+    {
+      "char": "走",
+      "primary_hex": "98 E5",
+      "candidate_hex": [
+        "98 E5"
+      ]
+    },
+    {
+      "char": "起",
+      "primary_hex": "98 E8",
+      "candidate_hex": [
+        "98 E8"
+      ]
+    },
+    {
+      "char": "越",
+      "primary_hex": "98 EB",
+      "candidate_hex": [
+        "98 EB"
+      ]
+    },
+    {
+      "char": "跑",
+      "primary_hex": "98 F5",
+      "candidate_hex": [
+        "98 F5"
+      ]
+    },
+    {
+      "char": "踩",
+      "primary_hex": "99 48",
+      "candidate_hex": [
+        "99 48"
+      ]
+    },
+    {
+      "char": "身",
+      "primary_hex": "99 60",
+      "candidate_hex": [
+        "99 60"
+      ]
+    },
+    {
+      "char": "转",
+      "primary_hex": "99 69",
+      "candidate_hex": [
+        "99 69"
+      ]
+    },
+    {
+      "char": "软",
+      "primary_hex": "99 6B",
+      "candidate_hex": [
+        "99 6B"
+      ]
+    },
+    {
+      "char": "达",
+      "primary_hex": "99 8A",
+      "candidate_hex": [
+        "99 8A"
+      ]
+    },
+    {
+      "char": "过",
+      "primary_hex": "99 8F",
+      "candidate_hex": [
+        "99 8F"
+      ]
+    },
+    {
+      "char": "还",
+      "primary_hex": "99 95",
+      "candidate_hex": [
+        "99 95"
+      ]
+    },
+    {
+      "char": "这",
+      "primary_hex": "99 96",
+      "candidate_hex": [
+        "99 96"
+      ]
+    },
+    {
+      "char": "进",
+      "primary_hex": "99 97",
+      "candidate_hex": [
+        "99 97"
+      ]
+    },
+    {
+      "char": "远",
+      "primary_hex": "99 98",
+      "candidate_hex": [
+        "99 98"
+      ]
+    },
+    {
+      "char": "连",
+      "primary_hex": "99 9A",
+      "candidate_hex": [
+        "99 9A"
+      ]
+    },
+    {
+      "char": "逃",
+      "primary_hex": "99 A8",
+      "candidate_hex": [
+        "99 A8"
+      ]
+    },
+    {
+      "char": "逞",
+      "primary_hex": "99 B5",
+      "candidate_hex": [
+        "99 B5"
+      ]
+    },
+    {
+      "char": "道",
+      "primary_hex": "99 C3",
+      "candidate_hex": [
+        "99 C3"
+      ]
+    },
+    {
+      "char": "避",
+      "primary_hex": "99 CB",
+      "candidate_hex": [
+        "99 CB"
+      ]
+    },
+    {
+      "char": "那",
+      "primary_hex": "99 D0",
+      "candidate_hex": [
+        "99 D0"
+      ]
+    },
+    {
+      "char": "部",
+      "primary_hex": "99 DA",
+      "candidate_hex": [
+        "99 DA"
+      ]
+    },
+    {
+      "char": "都",
+      "primary_hex": "99 DB",
+      "candidate_hex": [
+        "99 DB"
+      ]
+    },
+    {
+      "char": "里",
+      "primary_hex": "99 F4",
+      "candidate_hex": [
+        "99 F4"
+      ]
+    },
+    {
+      "char": "重",
+      "primary_hex": "99 F5",
+      "candidate_hex": [
+        "99 F5"
+      ]
+    },
+    {
+      "char": "野",
+      "primary_hex": "99 F6",
+      "candidate_hex": [
+        "99 F6"
+      ]
+    },
+    {
+      "char": "错",
+      "primary_hex": "9A 64",
+      "candidate_hex": [
+        "9A 64"
+      ]
+    },
+    {
+      "char": "间",
+      "primary_hex": "9A 7E",
+      "candidate_hex": [
+        "9A 7E"
+      ]
+    },
+    {
+      "char": "阔",
+      "primary_hex": "9A 88",
+      "candidate_hex": [
+        "9A 88"
+      ]
+    },
+    {
+      "char": "雪",
+      "primary_hex": "9A B6",
+      "candidate_hex": [
+        "9A B6"
+      ]
+    },
+    {
+      "char": "零",
+      "primary_hex": "9A B8",
+      "candidate_hex": [
+        "9A B8"
+      ]
+    },
+    {
+      "char": "震",
+      "primary_hex": "9A BE",
+      "candidate_hex": [
+        "9A BE"
+      ]
+    },
+    {
+      "char": "面",
+      "primary_hex": "9A CE",
+      "candidate_hex": [
+        "9A CE"
+      ]
+    },
+    {
+      "char": "音",
+      "primary_hex": "9A D7",
+      "candidate_hex": [
+        "9A D7"
+      ]
+    },
+    {
+      "char": "风",
+      "primary_hex": "9A F7",
+      "candidate_hex": [
+        "9A F7"
+      ]
+    },
+    {
+      "char": "飘",
+      "primary_hex": "9A F9",
+      "candidate_hex": [
+        "9A F9"
+      ]
+    },
+    {
+      "char": "飞",
+      "primary_hex": "9A FB",
+      "candidate_hex": [
+        "9A FB"
+      ]
+    },
+    {
+      "char": "粘",
+      "primary_hex": "9B 93",
+      "candidate_hex": [
+        "9B 93"
+      ]
+    },
+    {
+      "char": "黑",
+      "primary_hex": "9B 94",
+      "candidate_hex": [
+        "9B 94"
+      ]
+    }
+  ],
   "duplicates": {
     "掩": [
       "90 4A",

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "char": "例",
+      "primary_hex": "FA 40",
+      "candidate_hex": [
+        "FA 40"
+      ],
+      "replace": true
+    }
+  ]
+}

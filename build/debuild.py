@@ -10,12 +10,17 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from collections import OrderedDict
 from pathlib import Path
 
 
-SCRIPT_DIR = Path(__file__).resolve().parent
-ROOT_DIR = SCRIPT_DIR.parent
+if getattr(sys, "frozen", False):
+    ROOT_DIR = Path.cwd()
+    SCRIPT_DIR = ROOT_DIR / "build"
+else:
+    SCRIPT_DIR = Path(__file__).resolve().parent
+    ROOT_DIR = SCRIPT_DIR.parent
 DEFAULT_MAPPING_JSON = SCRIPT_DIR / "mapping.json"
 DEFAULT_SRC_DIR = ROOT_DIR / "output"
 DEFAULT_OUT_DIR = ROOT_DIR / "debuild"
@@ -27,6 +32,15 @@ DISABLE_END = "<!-- disable-list:end -->"
 def load_inverse_mapping(path: Path) -> dict[bytes, str]:
     data = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=OrderedDict)
     candidates = data.get("candidates") or data.get("mapping")
+    if not candidates and isinstance(data.get("entries"), list):
+        candidates = OrderedDict()
+        for entry in data["entries"]:
+            char = entry.get("char")
+            values = entry.get("candidate_hex") or []
+            if entry.get("primary_hex") and entry["primary_hex"] not in values:
+                values = [entry["primary_hex"], *values]
+            if char and values:
+                candidates[char] = values
     if not isinstance(candidates, dict):
         raise ValueError(f"{path} does not contain mapping data")
 

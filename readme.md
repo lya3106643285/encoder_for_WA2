@@ -34,6 +34,86 @@ python3 build/debuild.py
 python3 build/build.py --src-dir src --out-dir output
 ```
 
+## 扩展映射表
+
+`build/mapping.json` 会保留旧版字段 `mapping`、`candidates`，同时生成 `schema_version`、`metadata`、`entries`，便于后续工具按稳定结构读取。
+
+如需追加或覆盖字符映射，可以新建 `build/mapping.extra.json`，格式参考 `build/mapping.extra.example.json`：
+
+```json
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "char": "例",
+      "primary_hex": "FA 40",
+      "candidate_hex": ["FA 40"],
+      "replace": true
+    }
+  ]
+}
+```
+
+再次运行 `python3 build/build.py` 时，脚本会自动合并 `mapping.txt` 和 `build/mapping.extra.json` 后重新生成 `build/mapping.json`。
+
+## 打包
+
+打包脚本使用 PyInstaller 生成独立可执行文件，产物包含 Python 运行时，可在没有 Python 环境的同平台机器上运行。PyInstaller 不能直接跨系统打包：Linux 上生成 Linux 可执行文件，Win11 上生成 `.exe`。
+
+Linux 打包：
+
+```bash
+python3 -m venv .venv-build
+.venv-build/bin/python -m pip install pyinstaller
+.venv-build/bin/python build/package.py --clean
+```
+
+Win11 打包：
+
+```bat
+build\package-win.bat
+```
+
+也可以在 Win11 的 PowerShell/CMD 中手动执行：
+
+```bat
+py -3 -m venv .venv-build
+.venv-build\Scripts\python.exe -m pip install --upgrade pip pyinstaller
+.venv-build\Scripts\python.exe build\package.py --clean
+```
+
+如果使用 GitHub，可以手动触发 `.github/workflows/package-windows.yml`，它会在 `windows-latest` 上生成 Win11 x64 可执行文件并上传 artifact。
+
+Linux 打包产物：
+
+| 工具 | 路径 | 作用 |
+| --- | --- | --- |
+| 编码工具 | `dist/pseudo-sjis-build` | 等价于 `python3 build/build.py` |
+| 反编码工具 | `dist/pseudo-sjis-debuild` | 等价于 `python3 build/debuild.py` |
+
+Win11 打包产物：
+
+| 工具 | 路径 | 作用 |
+| --- | --- | --- |
+| 编码工具 | `dist\pseudo-sjis-build.exe` | 等价于 `python build\build.py` |
+| 反编码工具 | `dist\pseudo-sjis-debuild.exe` | 等价于 `python build\debuild.py` |
+
+运行独立程序时，在项目根目录执行。
+
+Linux：
+
+```bash
+./dist/pseudo-sjis-build
+./dist/pseudo-sjis-debuild
+```
+
+Win11：
+
+```bat
+dist\pseudo-sjis-build.exe
+dist\pseudo-sjis-debuild.exe
+```
+
 ## 支持的 UTF-8 字符
 
 当前编译器支持 9508 个 UTF-8 字符：

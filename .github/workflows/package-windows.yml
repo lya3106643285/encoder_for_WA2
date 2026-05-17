@@ -1,0 +1,50 @@
+name: Package Windows
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "build/**"
+      - "mapping.txt"
+      - "readme.md"
+      - ".github/workflows/package-windows.yml"
+
+jobs:
+  package-windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyInstaller
+        run: python -m pip install --upgrade pip pyinstaller
+
+      - name: Package
+        run: python build/package.py --clean
+
+      - name: Smoke test
+        shell: pwsh
+        run: |
+          .\dist\pseudo-sjis-build.exe
+          .\dist\pseudo-sjis-debuild.exe
+          if (Test-Path src\1001.txt) {
+            $src = Get-Content src\1001.txt -Raw -Encoding UTF8
+            $decoded = Get-Content debuild\1001.txt -Raw -Encoding UTF8
+            if ($src -ne $decoded) {
+              throw "Decoded file does not match source file."
+            }
+          }
+
+      - name: Upload Windows executables
+        uses: actions/upload-artifact@v4
+        with:
+          name: pseudo-sjis-win11-x64
+          path: |
+            dist/pseudo-sjis-build.exe
+            dist/pseudo-sjis-debuild.exe

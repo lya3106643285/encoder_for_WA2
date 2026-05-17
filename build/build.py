@@ -10,14 +10,20 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from collections import OrderedDict
 from pathlib import Path
 
 
-SCRIPT_DIR = Path(__file__).resolve().parent
-ROOT_DIR = SCRIPT_DIR.parent
+if getattr(sys, "frozen", False):
+    ROOT_DIR = Path.cwd()
+    SCRIPT_DIR = ROOT_DIR / "build"
+else:
+    SCRIPT_DIR = Path(__file__).resolve().parent
+    ROOT_DIR = SCRIPT_DIR.parent
 DEFAULT_MAPPING_TXT = ROOT_DIR / "mapping.txt"
 DEFAULT_MAPPING_JSON = SCRIPT_DIR / "mapping.json"
+DEFAULT_MAPPING_EXTRA = SCRIPT_DIR / "mapping.extra.json"
 DEFAULT_SRC_DIR = ROOT_DIR / "src"
 DEFAULT_OUT_DIR = ROOT_DIR / "output"
 README_PATH = ROOT_DIR / "readme.md"
@@ -66,8 +72,90 @@ def parse_mapping_txt(path: Path) -> OrderedDict[str, list[str]]:
     return mappings
 
 
-def write_mapping_json(mapping_txt: Path, mapping_json: Path) -> dict:
+def normalize_hex(hex_bytes: str) -> str:
+    return " ".join(part.upper() for part in hex_bytes.split())
+
+
+def add_mapping_candidate(
+    mappings: OrderedDict[str, list[str]],
+    char: str,
+    hex_bytes: str,
+    *,
+    replace: bool = False,
+) -> None:
+    if len(char) != 1:
+        raise ValueError(f"Mapping character must be one Unicode character: {char!r}")
+
+    normalized = normalize_hex(hex_bytes)
+    if replace or char not in mappings:
+        mappings[char] = []
+    if normalized not in mappings[char]:
+        mappings[char].append(normalized)
+
+
+def load_mapping_extension(path: Path) -> OrderedDict[str, list[str]]:
+    extension: OrderedDict[str, list[str]] = OrderedDict()
+    if not path.exists():
+        return extension
+
+    data = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=OrderedDict)
+
+    for char, hex_bytes in (data.get("mapping") or {}).items():
+        add_mapping_candidate(extension, char, hex_bytes, replace=True)
+
+    for char, values in (data.get("candidates") or {}).items():
+        if isinstance(values, str):
+            values = [values]
+        for index, hex_bytes in enumerate(values):
+            add_mapping_candidate(extension, char, hex_bytes, replace=index == 0)
+
+    for entry in data.get("entries") or []:
+        char = entry.get("char")
+        if not char:
+            raise ValueError(f"Extension entry is missing char: {entry!r}")
+
+        values = []
+        if entry.get("primary_hex"):
+            values.append(entry["primary_hex"])
+        if entry.get("hex"):
+            values.append(entry["hex"])
+        values.extend(entry.get("candidate_hex") or [])
+
+        if not values:
+            raise ValueError(f"Extension entry is missing hex bytes: {entry!r}")
+
+        replace = bool(entry.get("replace", True))
+        for index, hex_bytes in enumerate(values):
+            add_mapping_candidate(extension, char, hex_bytes, replace=replace and index == 0)
+
+    return extension
+
+
+def merge_mapping_extension(
+    mappings: OrderedDict[str, list[str]], extension: OrderedDict[str, list[str]]
+) -> None:
+    for char, values in extension.items():
+        for index, hex_bytes in enumerate(values):
+            add_mapping_candidate(mappings, char, hex_bytes, replace=index == 0)
+
+
+def build_entries(candidates: OrderedDict[str, list[str]]) -> list[OrderedDict[str, object]]:
+    return [
+        OrderedDict(
+            [
+                ("char", char),
+                ("primary_hex", values[0]),
+                ("candidate_hex", values),
+            ]
+        )
+        for char, values in candidates.items()
+    ]
+
+
+def write_mapping_json(mapping_txt: Path, mapping_json: Path, mapping_extra: Path) -> dict:
     candidates = parse_mapping_txt(mapping_txt)
+    extension = load_mapping_extension(mapping_extra)
+    merge_mapping_extension(candidates, extension)
     primary = OrderedDict((char, values[0]) for char, values in candidates.items())
     duplicates = OrderedDict(
         (char, values) for char, values in candidates.items() if len(values) > 1
@@ -75,11 +163,24 @@ def write_mapping_json(mapping_txt: Path, mapping_json: Path) -> dict:
 
     data = OrderedDict(
         [
-            ("source", str(mapping_txt.relative_to(ROOT_DIR))),
+            ("schema_version", 1),
             ("format", "pseudo-sjis-cn-to-hex"),
+            (
+                "metadata",
+                OrderedDict(
+                    [
+                        ("source", str(mapping_txt.relative_to(ROOT_DIR))),
+                        ("extension", str(mapping_extra.relative_to(ROOT_DIR)) if mapping_extra.exists() else None),
+                        ("mapping_entries", len(primary)),
+                        ("candidate_entries", sum(len(values) for values in candidates.values())),
+                    ]
+                ),
+            ),
+            ("source", str(mapping_txt.relative_to(ROOT_DIR))),
             ("fallback", "ASCII bytes are preserved; CP932 is used for encodable unmapped non-ASCII characters."),
             ("mapping", primary),
             ("candidates", candidates),
+            ("entries", build_entries(candidates)),
             ("duplicates", duplicates),
         ]
     )
@@ -101,7 +202,7 @@ def load_mapping_json(path: Path) -> dict[str, str]:
 
 
 def hex_to_bytes(hex_bytes: str) -> bytes:
-    return bytes(int(part, 16) for part in hex_bytes.split())
+    return bytes(int(part, 16) for part in normalize_hex(hex_bytes).split())
 
 
 def bytes_to_hex(data: bytes) -> str:
@@ -230,6 +331,7 @@ def main() -> int:
     )
     parser.add_argument("--mapping-txt", type=Path, default=DEFAULT_MAPPING_TXT)
     parser.add_argument("--mapping-json", type=Path, default=DEFAULT_MAPPING_JSON)
+    parser.add_argument("--mapping-extra", type=Path, default=DEFAULT_MAPPING_EXTRA)
     parser.add_argument("--src-dir", type=Path, default=DEFAULT_SRC_DIR)
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR)
     parser.add_argument(
@@ -239,7 +341,7 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    data = write_mapping_json(args.mapping_txt, args.mapping_json)
+    data = write_mapping_json(args.mapping_txt, args.mapping_json, args.mapping_extra)
     print(f"Wrote {args.mapping_json} ({len(data['mapping'])} entries)")
 
     if args.mapping_only:
